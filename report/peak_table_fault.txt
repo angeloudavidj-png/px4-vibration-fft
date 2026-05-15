@@ -1,0 +1,16 @@
+FAULT SCENARIO, top peaks
+============================================================
+ Freq (Hz)   Amp (m/s^2)  Axis  Classification                                    Notes
+----------------------------------------------------------------------------------------------------------------------------------
+     74.22         0.412     y  Motor 1P (rotor imbalance / once-per-rev)         shaft fundamental, expected from rotor unbalance
+     74.22         0.412     x  Motor 1P (rotor imbalance / once-per-rev)         shaft fundamental, expected from rotor unbalance
+    150.15         0.334     z  Blade-pass 2P                                     aerodynamic loading at blade-pass order
+    152.34         0.279     z  Blade-pass 2P                                     aerodynamic loading at blade-pass order
+    150.15         0.171     x  Blade-pass 2P                                     aerodynamic loading at blade-pass order
+    150.15         0.169     y  Blade-pass 2P                                     aerodynamic loading at blade-pass order
+    211.91         0.141     x  Non-synchronous (suspect bearing / structural)    f/f_1P = 2.82, off integer orders, investigate bearing race or airframe resonance
+     76.17         0.126     y  Motor 1P (rotor imbalance / once-per-rev)         shaft fundamental, expected from rotor unbalance
+    152.34         0.110     x  Blade-pass 2P                                     aerodynamic loading at blade-pass order
+    152.34         0.110     y  Blade-pass 2P                                     aerodynamic loading at blade-pass order
+    211.91         0.099     y  Non-synchronous (suspect bearing / structural)    f/f_1P = 2.82, off integer orders, investigate bearing race or airframe resonance
+     74.22         0.098     z  Motor 1P (rotor imbalance / once-per-rev)         shaft fundamental, expected from rotor unbalance

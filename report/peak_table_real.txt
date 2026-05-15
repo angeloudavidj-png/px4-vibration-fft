@@ -1,0 +1,16 @@
+REAL PX4 LOG (CAPSULE QUAD 200 mm), top peaks
+Source: https://review.px4.io/plot_app?log=416d124c-59c5-4d29-983a-b0c5cdf95b3a
+============================================================
+ Freq (Hz)   Amp (m/s^2)  Axis  Classification                                    Notes
+----------------------------------------------------------------------------------------------------------------------------------
+     99.12         1.711     x  Motor 1P (rotor imbalance / once-per-rev)         shaft fundamental, expected from rotor unbalance
+     99.12         1.662     y  Motor 1P (rotor imbalance / once-per-rev)         shaft fundamental, expected from rotor unbalance
+    196.29         0.791     z  Blade-pass 2P                                     aerodynamic loading at blade-pass order
+    100.10         0.762     z  Motor 1P (rotor imbalance / once-per-rev)         shaft fundamental, expected from rotor unbalance
+    195.31         0.712     x  Blade-pass 2P                                     aerodynamic loading at blade-pass order
+    195.31         0.567     y  Blade-pass 2P                                     aerodynamic loading at blade-pass order
+     33.20         0.412     y  Harmonic ~0P                                      near integer order 0
+    395.51         0.111     z  Motor 4P harmonic                                 higher order rotor harmonic
+    389.16         0.081     x  Motor 4P harmonic                                 higher order rotor harmonic
+    584.96         0.044     z  Harmonic ~6P                                      near integer order 6
+    397.95         0.042     y  Motor 4P harmonic                                 higher order rotor harmonic

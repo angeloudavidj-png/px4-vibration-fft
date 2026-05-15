@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Real PX4 flight logs are large (this one is 148 MB). Not stored in git.
+# See README "Reproducing the real-log scenario" for the curl command.
+data/*.ulg

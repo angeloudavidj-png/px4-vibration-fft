@@ -1,0 +1,16 @@
+NOMINAL SCENARIO, top peaks
+============================================================
+ Freq (Hz)   Amp (m/s^2)  Axis  Classification                                    Notes
+----------------------------------------------------------------------------------------------------------------------------------
+    150.15         0.336     z  Blade-pass 2P                                     aerodynamic loading at blade-pass order
+    152.34         0.276     z  Blade-pass 2P                                     aerodynamic loading at blade-pass order
+     74.22         0.231     x  Motor 1P (rotor imbalance / once-per-rev)         shaft fundamental, expected from rotor unbalance
+     74.22         0.227     y  Motor 1P (rotor imbalance / once-per-rev)         shaft fundamental, expected from rotor unbalance
+    150.15         0.173     y  Blade-pass 2P                                     aerodynamic loading at blade-pass order
+    150.15         0.171     x  Blade-pass 2P                                     aerodynamic loading at blade-pass order
+     76.17         0.127     x  Motor 1P (rotor imbalance / once-per-rev)         shaft fundamental, expected from rotor unbalance
+     76.17         0.126     y  Motor 1P (rotor imbalance / once-per-rev)         shaft fundamental, expected from rotor unbalance
+    152.34         0.111     y  Blade-pass 2P                                     aerodynamic loading at blade-pass order
+    152.34         0.110     x  Blade-pass 2P                                     aerodynamic loading at blade-pass order
+    225.10         0.077     z  Motor 3P harmonic                                 non-sinusoidal aero loading
+    228.52         0.056     z  Motor 3P harmonic                                 non-sinusoidal aero loading

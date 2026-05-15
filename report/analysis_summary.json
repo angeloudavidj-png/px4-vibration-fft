@@ -1,0 +1,311 @@
+{
+  "nominal": {
+    "label": "nominal",
+    "fs_hz": 2000.0,
+    "duration_s": 19.9995,
+    "broadband_rms_m_s2": 1.3524288853838211,
+    "mean_motor_hz": 74.89754484428217,
+    "expected_blade_pass_hz": 149.79508968856433,
+    "top_peaks": [
+      {
+        "freq_hz": 150.15,
+        "amp_m_s2": 0.3361,
+        "axis": "z",
+        "classification": "Blade-pass 2P",
+        "notes": "aerodynamic loading at blade-pass order"
+      },
+      {
+        "freq_hz": 152.34,
+        "amp_m_s2": 0.2763,
+        "axis": "z",
+        "classification": "Blade-pass 2P",
+        "notes": "aerodynamic loading at blade-pass order"
+      },
+      {
+        "freq_hz": 74.22,
+        "amp_m_s2": 0.231,
+        "axis": "x",
+        "classification": "Motor 1P (rotor imbalance / once-per-rev)",
+        "notes": "shaft fundamental, expected from rotor unbalance"
+      },
+      {
+        "freq_hz": 74.22,
+        "amp_m_s2": 0.2273,
+        "axis": "y",
+        "classification": "Motor 1P (rotor imbalance / once-per-rev)",
+        "notes": "shaft fundamental, expected from rotor unbalance"
+      },
+      {
+        "freq_hz": 150.15,
+        "amp_m_s2": 0.1732,
+        "axis": "y",
+        "classification": "Blade-pass 2P",
+        "notes": "aerodynamic loading at blade-pass order"
+      },
+      {
+        "freq_hz": 150.15,
+        "amp_m_s2": 0.1705,
+        "axis": "x",
+        "classification": "Blade-pass 2P",
+        "notes": "aerodynamic loading at blade-pass order"
+      },
+      {
+        "freq_hz": 76.17,
+        "amp_m_s2": 0.1273,
+        "axis": "x",
+        "classification": "Motor 1P (rotor imbalance / once-per-rev)",
+        "notes": "shaft fundamental, expected from rotor unbalance"
+      },
+      {
+        "freq_hz": 76.17,
+        "amp_m_s2": 0.1262,
+        "axis": "y",
+        "classification": "Motor 1P (rotor imbalance / once-per-rev)",
+        "notes": "shaft fundamental, expected from rotor unbalance"
+      },
+      {
+        "freq_hz": 152.34,
+        "amp_m_s2": 0.1112,
+        "axis": "y",
+        "classification": "Blade-pass 2P",
+        "notes": "aerodynamic loading at blade-pass order"
+      },
+      {
+        "freq_hz": 152.34,
+        "amp_m_s2": 0.1101,
+        "axis": "x",
+        "classification": "Blade-pass 2P",
+        "notes": "aerodynamic loading at blade-pass order"
+      },
+      {
+        "freq_hz": 225.1,
+        "amp_m_s2": 0.0774,
+        "axis": "z",
+        "classification": "Motor 3P harmonic",
+        "notes": "non-sinusoidal aero loading"
+      },
+      {
+        "freq_hz": 228.52,
+        "amp_m_s2": 0.0558,
+        "axis": "z",
+        "classification": "Motor 3P harmonic",
+        "notes": "non-sinusoidal aero loading"
+      }
+    ],
+    "meta": {
+      "source": "synthetic",
+      "platform": "Alta X class octorotor (modeled)",
+      "n_motors": 8,
+      "n_blades": 2,
+      "hover_rpm_nominal": 4500.0,
+      "blade_pass_order": 2,
+      "prop_imbalance_motor": 3,
+      "prop_imbalance_strength": 1.6,
+      "bearing_defect_motor": null,
+      "bearing_defect_hz": 47.0
+    }
+  },
+  "fault": {
+    "label": "fault",
+    "fs_hz": 2000.0,
+    "duration_s": 19.9995,
+    "broadband_rms_m_s2": 1.451273393351699,
+    "mean_motor_hz": 74.89754484428217,
+    "expected_blade_pass_hz": 149.79508968856433,
+    "top_peaks": [
+      {
+        "freq_hz": 74.22,
+        "amp_m_s2": 0.4122,
+        "axis": "y",
+        "classification": "Motor 1P (rotor imbalance / once-per-rev)",
+        "notes": "shaft fundamental, expected from rotor unbalance"
+      },
+      {
+        "freq_hz": 74.22,
+        "amp_m_s2": 0.4119,
+        "axis": "x",
+        "classification": "Motor 1P (rotor imbalance / once-per-rev)",
+        "notes": "shaft fundamental, expected from rotor unbalance"
+      },
+      {
+        "freq_hz": 150.15,
+        "amp_m_s2": 0.3343,
+        "axis": "z",
+        "classification": "Blade-pass 2P",
+        "notes": "aerodynamic loading at blade-pass order"
+      },
+      {
+        "freq_hz": 152.34,
+        "amp_m_s2": 0.2787,
+        "axis": "z",
+        "classification": "Blade-pass 2P",
+        "notes": "aerodynamic loading at blade-pass order"
+      },
+      {
+        "freq_hz": 150.15,
+        "amp_m_s2": 0.171,
+        "axis": "x",
+        "classification": "Blade-pass 2P",
+        "notes": "aerodynamic loading at blade-pass order"
+      },
+      {
+        "freq_hz": 150.15,
+        "amp_m_s2": 0.1689,
+        "axis": "y",
+        "classification": "Blade-pass 2P",
+        "notes": "aerodynamic loading at blade-pass order"
+      },
+      {
+        "freq_hz": 211.91,
+        "amp_m_s2": 0.1412,
+        "axis": "x",
+        "classification": "Non-synchronous (suspect bearing / structural)",
+        "notes": "f/f_1P = 2.82, off integer orders, investigate bearing race or airframe resonance"
+      },
+      {
+        "freq_hz": 76.17,
+        "amp_m_s2": 0.1264,
+        "axis": "y",
+        "classification": "Motor 1P (rotor imbalance / once-per-rev)",
+        "notes": "shaft fundamental, expected from rotor unbalance"
+      },
+      {
+        "freq_hz": 152.34,
+        "amp_m_s2": 0.1101,
+        "axis": "x",
+        "classification": "Blade-pass 2P",
+        "notes": "aerodynamic loading at blade-pass order"
+      },
+      {
+        "freq_hz": 152.34,
+        "amp_m_s2": 0.1097,
+        "axis": "y",
+        "classification": "Blade-pass 2P",
+        "notes": "aerodynamic loading at blade-pass order"
+      },
+      {
+        "freq_hz": 211.91,
+        "amp_m_s2": 0.0994,
+        "axis": "y",
+        "classification": "Non-synchronous (suspect bearing / structural)",
+        "notes": "f/f_1P = 2.82, off integer orders, investigate bearing race or airframe resonance"
+      },
+      {
+        "freq_hz": 74.22,
+        "amp_m_s2": 0.0977,
+        "axis": "z",
+        "classification": "Motor 1P (rotor imbalance / once-per-rev)",
+        "notes": "shaft fundamental, expected from rotor unbalance"
+      }
+    ],
+    "meta": {
+      "source": "synthetic",
+      "platform": "Alta X class octorotor (modeled)",
+      "n_motors": 8,
+      "n_blades": 2,
+      "hover_rpm_nominal": 4500.0,
+      "blade_pass_order": 2,
+      "prop_imbalance_motor": 3,
+      "prop_imbalance_strength": 3.2,
+      "bearing_defect_motor": 5,
+      "bearing_defect_hz": 212.0
+    }
+  },
+  "real": {
+    "label": "real_capsule_quad_200mm",
+    "fs_hz": 4000.0,
+    "duration_s": 320.94425,
+    "broadband_rms_m_s2": 9.981849523779815,
+    "mean_motor_hz": 99.12109375,
+    "expected_blade_pass_hz": 195.3125,
+    "top_peaks": [
+      {
+        "freq_hz": 99.12,
+        "amp_m_s2": 1.7113,
+        "axis": "x",
+        "classification": "Motor 1P (rotor imbalance / once-per-rev)",
+        "notes": "shaft fundamental, expected from rotor unbalance"
+      },
+      {
+        "freq_hz": 99.12,
+        "amp_m_s2": 1.6624,
+        "axis": "y",
+        "classification": "Motor 1P (rotor imbalance / once-per-rev)",
+        "notes": "shaft fundamental, expected from rotor unbalance"
+      },
+      {
+        "freq_hz": 196.29,
+        "amp_m_s2": 0.7909,
+        "axis": "z",
+        "classification": "Blade-pass 2P",
+        "notes": "aerodynamic loading at blade-pass order"
+      },
+      {
+        "freq_hz": 100.1,
+        "amp_m_s2": 0.7621,
+        "axis": "z",
+        "classification": "Motor 1P (rotor imbalance / once-per-rev)",
+        "notes": "shaft fundamental, expected from rotor unbalance"
+      },
+      {
+        "freq_hz": 195.31,
+        "amp_m_s2": 0.7123,
+        "axis": "x",
+        "classification": "Blade-pass 2P",
+        "notes": "aerodynamic loading at blade-pass order"
+      },
+      {
+        "freq_hz": 195.31,
+        "amp_m_s2": 0.567,
+        "axis": "y",
+        "classification": "Blade-pass 2P",
+        "notes": "aerodynamic loading at blade-pass order"
+      },
+      {
+        "freq_hz": 33.2,
+        "amp_m_s2": 0.4116,
+        "axis": "y",
+        "classification": "Harmonic ~0P",
+        "notes": "near integer order 0"
+      },
+      {
+        "freq_hz": 395.51,
+        "amp_m_s2": 0.111,
+        "axis": "z",
+        "classification": "Motor 4P harmonic",
+        "notes": "higher order rotor harmonic"
+      },
+      {
+        "freq_hz": 389.16,
+        "amp_m_s2": 0.0809,
+        "axis": "x",
+        "classification": "Motor 4P harmonic",
+        "notes": "higher order rotor harmonic"
+      },
+      {
+        "freq_hz": 584.96,
+        "amp_m_s2": 0.0441,
+        "axis": "z",
+        "classification": "Harmonic ~6P",
+        "notes": "near integer order 6"
+      },
+      {
+        "freq_hz": 397.95,
+        "amp_m_s2": 0.0418,
+        "axis": "y",
+        "classification": "Motor 4P harmonic",
+        "notes": "higher order rotor harmonic"
+      }
+    ],
+    "meta": {
+      "source": "/Users/djangelou/Documents/Career/Vibration/drone_fft/data/capsule_quad_416d124c.ulg",
+      "topic": "sensor_accel_fifo",
+      "sys_hw": "CUBEPILOT_CUBEORANGE",
+      "sys_name": "PX4",
+      "ver_sw_release_int": 17826047,
+      "n_blades": 2,
+      "airframe": "Capsule Quad 200 mm (PX4 review log)",
+      "log_review_url": "https://review.px4.io/plot_app?log=416d124c-59c5-4d29-983a-b0c5cdf95b3a"
+    }
+  }
+}
