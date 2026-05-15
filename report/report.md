@@ -15,7 +15,7 @@ Build a frequency domain diagnostic pipeline for multirotor IMU data that:
 3. Locates spectral peaks and classifies each one against expected rotor signatures (motor 1P, blade-pass NP, harmonics) versus non-synchronous tones that flag bearing or structural faults.
 4. Produces a diagnostic verdict and recommended maintenance actions.
 
-The goal is to demonstrate a workflow directly applicable to eVTOL platforms like Archer's Midnight, where vibration signatures drive notch filter tuning, structural fatigue accounting, IMU calibration, and motor health monitoring.
+The goal is to demonstrate a workflow directly applicable to production multirotor and eVTOL platforms, where vibration signatures drive notch filter tuning, structural fatigue accounting, IMU calibration, and motor health monitoring.
 
 ---
 
@@ -195,15 +195,15 @@ The pipeline now demonstrably ingests a real PX4 ULog, recovers the motor and bl
 
 ---
 
-## 5. Relevance to Archer Aviation
+## 5. Relevance to production eVTOL and multirotor programs
 
-Archer's Midnight is a 12-rotor tilting eVTOL. The vibration environment is substantially more complex than a multirotor because (a) the rotors tilt through the transition between hover and cruise, sweeping their harmonic frequencies through the structural mode space; (b) the airframe is large enough that structural modes overlap with rotor harmonics; and (c) certification under SC-VTOL requires demonstrated insensitivity of safety-critical avionics to vibration across the entire envelope.
+A production tilting-rotor eVTOL carries a more complex vibration environment than a fixed-geometry multirotor because (a) the rotors tilt through the transition between hover and cruise, sweeping their harmonic frequencies through the structural mode space; (b) the airframe is large enough that structural modes overlap with rotor harmonics; and (c) civil certification (SC-VTOL or equivalent) requires demonstrated insensitivity of safety-critical avionics to vibration across the entire flight envelope.
 
-The pipeline here addresses the exact analysis primitives that program needs:
+The pipeline here addresses the exact analysis primitives such a program needs:
 
 1. **Order tracking through transition.** The spectrogram with overlaid RPM gives the time-frequency map needed to identify when rotor harmonics cross structural modes during tilt. The same code with `compute_spectrogram` and the RPM track from `esc_status` does this directly.
-2. **Bearing health surveillance.** The non-synchronous peak classifier is the screen that catches early bearing damage before it becomes a single-point failure. On a 12-rotor eVTOL with passengers, that's not optional.
-3. **Notch filter parameter generation.** The peak classifier output is precisely what feeds the flight controller's gyro notch filters, which Archer must tune per-airframe.
+2. **Bearing health surveillance.** The non-synchronous peak classifier is the screen that catches early bearing damage before it becomes a single-point failure. On a passenger-carrying eVTOL with many rotors, that's not optional.
+3. **Notch filter parameter generation.** The peak classifier output is precisely what feeds the flight controller's gyro notch filters, which any production program must tune per-airframe.
 4. **Structural fatigue accounting.** Broadband RMS plus harmonic content is the input to Miner's rule-style fatigue cycle counts on airframe joints. The PSD here is the front-end of that workflow.
 
 This is a portfolio piece, not a flight-cleared tool. It's small enough that I could walk a recruiter through every line of the FFT pipeline and the rationale behind each parameter choice. The same skeleton scales to production with a real PX4 stream, ESC telemetry, and a per-bearing fault-frequency table.

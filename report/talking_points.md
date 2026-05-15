@@ -1,13 +1,13 @@
 # Recruiter Talking Points: Drone Vibration FFT Analysis
 
-For: Archer Aviation conversation
+For: eVTOL, multirotor, and aerospace recruiter conversations
 Project name: PX4 multirotor vibration FFT diagnostic pipeline
 
 ---
 
 ## 30-second elevator version
 
-> "I built a Python pipeline that takes raw PX4 IMU logs, runs Welch PSD and STFT spectrograms, and classifies every spectral peak against expected rotor signatures. I validated it two ways. On a synthesized Alta X hover it recovers the 75 Hz motor 1P and 150 Hz blade-pass to within 1% and correctly flags both rotor imbalance and an injected bearing race defect. On a real public PX4 log from a 200 mm quadrotor it pulls a 99 Hz motor 1P and a 195 Hz blade-pass 2P with a 1.97 harmonic ratio out of the native-rate sensor_accel_fifo stream. The same skeleton would feed Midnight's gyro notch-filter tuning and bearing health surveillance."
+> "I built a Python pipeline that takes raw PX4 IMU logs, runs Welch PSD and STFT spectrograms, and classifies every spectral peak against expected rotor signatures. I validated it two ways. On a synthesized Alta X hover it recovers the 75 Hz motor 1P and 150 Hz blade-pass to within 1% and correctly flags both rotor imbalance and an injected bearing race defect. On a real public PX4 log from a 200 mm quadrotor it pulls a 99 Hz motor 1P and a 195 Hz blade-pass 2P with a 1.97 harmonic ratio out of the native-rate sensor_accel_fifo stream. The same skeleton feeds gyro notch-filter tuning and bearing health surveillance on any production multirotor or tilting-rotor eVTOL."
 
 That's the 30-second pitch. Below are the deeper talking points if the conversation goes there.
 
@@ -27,11 +27,11 @@ The pipeline has four stages:
 
 ---
 
-## Why this matters for Archer
+## Why this matters for eVTOL and multirotor programs
 
-Two specific connections to Midnight's program:
+Two specific connections to any production tilting-rotor or fixed-geometry multirotor program:
 
-**Notch filter tuning.** PX4's gyro notch filters get the rotor 1P and NP frequencies as parameters. A tool that auto-extracts those from flight log data is the front end of an autotuner. On Midnight with 12 tilting rotors, the harmonic frequencies sweep through the spectrum during transition, and the notch filters have to track. The order-tracking version of this pipeline, with `esc_status` RPM overlaid on the spectrogram, is what makes that tractable.
+**Notch filter tuning.** PX4's gyro notch filters get the rotor 1P and NP frequencies as parameters. A tool that auto-extracts those from flight log data is the front end of an autotuner. On a tilting-rotor eVTOL with many rotors, the harmonic frequencies sweep through the spectrum during transition, and the notch filters have to track. The order-tracking version of this pipeline, with `esc_status` RPM overlaid on the spectrogram, is what makes that tractable.
 
 **Bearing health surveillance.** With 12 rotors and passengers on board, a single bearing failure is unacceptable. The non-synchronous peak detector is the screen that catches early-stage bearing damage well before broadband RMS rises above any threshold. In the fault demo, broadband RMS went up only 7%, but the 212 Hz peak was a clean unambiguous signal. RMS-only monitoring would have missed it.
 
@@ -97,6 +97,6 @@ That third point is the one I think most matters. The real-log validation remove
 
 If the conversation goes well, the question I want to land is some version of:
 
-> "What does Archer's vibration analysis stack look like in-house? Is there an internship slot where I can extend this kind of work against real Midnight flight data?"
+> "What does your team's vibration analysis stack look like in-house? Is there a role where I can extend this kind of work against real flight data from your platform?"
 
 That gives them an opening to talk about their tooling, and it positions me as someone who's already started building toward their problem, not someone asking for an introduction to the problem.

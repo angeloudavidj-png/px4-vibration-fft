@@ -1,6 +1,6 @@
 # Drone Vibration FFT Analysis
 
-A frequency domain diagnostic pipeline for multirotor IMU data. Built as a portfolio piece for an Archer Aviation recruiter conversation.
+A frequency domain diagnostic pipeline for multirotor IMU data. Built as a portfolio piece demonstrating end-to-end PX4 vibration analysis, from raw `.ulg` log through PSD, peak classification, and diagnostic verdict.
 
 ## What this does
 
